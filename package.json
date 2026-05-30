@@ -1,0 +1,19 @@
+{
+  "name": "ftdh-agent-demo",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tools:list": "node tools/cli.mjs list",
+    "tools:config": "node tools/cli.mjs call get_app_config",
+    "tools:showcase": "node tools/cli.mjs call get_showcase_cases \"{}\"",
+    "tools:mcp": "node tools/mcp-server.mjs",
+    "agent": "node agent/cli.mjs",
+    "agent:llm": "node agent/cli.mjs ask",
+    "agent:showcase": "node agent/cli.mjs showcase",
+    "agent:sla": "node agent/cli.mjs sla",
+    "web:api": "cd web-app && node server.mjs",
+    "web:dev": "cd web-app && npm.cmd run dev",
+    "web:build": "cd web-app && npm.cmd run build"
+  }
+}

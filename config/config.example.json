@@ -1,0 +1,73 @@
+{
+  "environment": "local-demo",
+  "database": {
+    "sqlServer": {
+      "server": "(localdb)\\FTDHDemoDB",
+      "database": "FTDH_Demo",
+      "user": "",
+      "password": ""
+    }
+  },
+  "llm": {
+    "provider": "openai",
+    "temperature": 0.2,
+    "maxOutputTokens": 1200,
+    "maxToolRounds": 6,
+    "providers": {
+      "openai": {
+        "apiKey": "",
+        "apiKeyEnv": "OPENAI_API_KEY",
+        "baseUrl": "https://api.openai.com/v1",
+        "model": "your-openai-model"
+      },
+      "openrouter": {
+        "apiKey": "",
+        "apiKeyEnv": "OPENROUTER_API_KEY",
+        "baseUrl": "https://openrouter.ai/api/v1",
+        "model": "openrouter/free",
+        "appName": "FTDH Compliance Monitor",
+        "siteUrl": "http://127.0.0.1:5173"
+      },
+      "azureOpenAI": {
+        "apiKey": "",
+        "apiKeyEnv": "AZURE_OPENAI_API_KEY",
+        "endpoint": "https://your-resource.openai.azure.com",
+        "deployment": "your-deployment-name",
+        "apiVersion": "2024-12-01-preview"
+      },
+      "anthropic": {
+        "apiKey": "",
+        "apiKeyEnv": "ANTHROPIC_API_KEY",
+        "baseUrl": "https://api.anthropic.com",
+        "model": "your-anthropic-model"
+      },
+      "local": {
+        "baseUrl": "http://localhost:11434",
+        "model": "your-local-model"
+      }
+    }
+  },
+  "agent": {
+    "name": "FTDHAutomationAgent",
+    "runDir": "agent_runs",
+    "autoApproveDefault": false,
+    "defaultSlaAsOf": "2026-05-18T12:00:00"
+  },
+  "services": {
+    "mockFtdh": {
+      "enabled": true,
+      "baseUrl": "mock://ftdh",
+      "logDisputeOperation": "FTDHLogDispute",
+      "disputeOnToListOperation": "FTDHDisputeOnToList"
+    },
+    "lienService": {
+      "enabled": true,
+      "baseUrl": "mock://lien-service"
+    }
+  },
+  "links": {
+    "oneLinkFtdh": "https://1link.net.pk/products-services/fraudulent-transaction-dispute-handling-ftdh/",
+    "sbpComplaints": "https://www.sbp.org.pk/cpd/cpd-com.asp",
+    "sbpEftRegulations": "https://www.sbp.org.pk/psd/2018/C3.htm"
+  }
+}

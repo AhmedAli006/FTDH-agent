@@ -1,0 +1,7 @@
+config/config.local.json
+agent_runs/
+tool_outputs/
+*.log
+node_modules/
+web-app/node_modules/
+web-app/dist/

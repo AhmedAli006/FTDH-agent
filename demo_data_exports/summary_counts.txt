@@ -1,0 +1,9 @@
+EntityName            RecordCount
+--------------------- -----------
+Customers                    1214
+Accounts                     1214
+Transactions                18025
+FraudAlerts                    25
+FTDHCases                       8
+LienRequests                    8
+ComplianceEscalations           5
